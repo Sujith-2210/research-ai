@@ -1,0 +1,10 @@
+google-genai
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+networkx
+pytest
+streamlit
+tenacity
+regex
