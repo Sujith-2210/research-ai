@@ -66,7 +66,7 @@ graph TD
 ### Installation
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/research-ai.git
+    git clone https://github.com/Sujith-2210/research-ai.git
     cd research-ai
     ```
 2.  Install dependencies:
